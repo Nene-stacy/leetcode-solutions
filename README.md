@@ -1,1 +1,2 @@
-# solutions to leetcode problems i solve.
+# learning Js from Leetcode.
+tracking my 30days leetcode js challenge. 
